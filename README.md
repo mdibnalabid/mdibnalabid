@@ -67,7 +67,7 @@
 <!-- Add a new project as a new row. -->
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
-| **Pothole Detection & Counting** | Detects and counts potholes in road photos with a Faster R-CNN model, chosen after comparing HOG + SVM, YOLOv8n and RT-DETR-L. Team project. | Python, PyTorch, Faster R-CNN, Streamlit | [Repo](https://github.com/mdibnalabid/pothole-detection-app) |
+| **Pothole Detection & Counting** | Detects and counts potholes in road photos with a Faster R-CNN model, chosen after comparing HOG + SVM, YOLOv8n and RT-DETR-L. Team project. | Python, PyTorch, Faster R-CNN, Streamlit | [Live App](https://pothole-detection-app-as79zpnjzewhnfhpjhhmq8.streamlit.app/) · [Repo](https://github.com/mdibnalabid/pothole-detection-app) |
 | **Employee Attrition Prediction** | Predicts attrition risk with SMOTE and XGBoost, and explains each prediction with SHAP. | Python, XGBoost, SHAP, Streamlit | [Live App](https://employee-attrition-prediction-6rmonhr94uim57z8mjsel9.streamlit.app/) · [Repo](https://github.com/mdibnalabid/employee-attrition-prediction) |
 | **Tech Stack Recommender** | Matches a user's skills to career paths and tech stacks using TF-IDF and cosine similarity. | Python, scikit-learn, Streamlit | [Live App](https://tech-stack-recommender-fbuup8nvoqey99jcf3fjgf.streamlit.app/) · [Repo](https://github.com/mdibnalabid/tech-stack-recommender) |
 | **Fraud Detection System** | Scores transactions with an Isolation Forest, explains each score with SHAP, and manages alerts through a FastAPI backend. Team project. | Python, scikit-learn, SHAP, FastAPI | [Repo](https://github.com/mdibnalabid/Fraud-Detection-System) |
