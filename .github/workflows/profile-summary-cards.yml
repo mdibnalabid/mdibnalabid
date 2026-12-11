@@ -20,6 +20,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write          # job-level too: push the generated SVGs back to main
     steps:
       - uses: actions/checkout@v4          # the action commits the SVGs into this checkout
       - uses: vn7n24fzkq/github-profile-summary-cards@release
